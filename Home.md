@@ -77,7 +77,7 @@ root@<CONTAINER_ID>:/build#
 ```
 
 ## Usage
-From this prompt, the user is able to run commands of the classifier in order to train, classify and evaluate a model.
+From this prompt, the user is able to use the classifier's command line in order to train, classify and evaluate a model.
 At first, create two sub-folders in the ./static folder: one for the storage of the models, let's call it "models" and one for the storage of the point clouds, let's call it "class_data". Subsequently, add the desired point clouds (in LAS / LAZ format) to the folder "class_data". There are two main functionalities of the classifier:
 -- Generate a model through the training process
 -- Classify a point cloud using a model
