@@ -82,9 +82,9 @@ root@<CONTAINER_ID>:/build#
 From this prompt, the user is able to use the classifier's command line in order to train, classify and evaluate a model.
 At first, create two sub-folders in the ./static folder: one for the storage of the models, let's call it "models" and one for the storage of the point clouds, let's call it "class_data". Subsequently, add the desired point clouds (in LAS / LAZ format) to the folder "class_data". There are two main functionalities of the classifier:
 
--- Generate a model through the training process
+-- Model generation through the training process
 
--- Classify a point cloud using a model
+-- Point cloud classification using a model
 
 ## Model generation
 At first, store in the "class_data" folder, the point cloud(s) that will be used in the training process. Be aware that the point cloud(s) has to be already classified in order the classifier to use the classification labels as ground truth and train the model. Use an external software (CloudCompare is recommended) in order to check if the point clouds are classified and which classes have been labeled before the training process.
