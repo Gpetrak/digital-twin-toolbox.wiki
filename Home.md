@@ -2,7 +2,7 @@
 
 Digital Twin Toolbox classifier is a tool for point cloud classification which is based on the [OpenPointClass](https://github.com/uav4geo/OpenPointClass), a C++ implementation for the machine learning algorithms of Random Forest and Gradient Boosted trees. The user is able train the classifier with point clouds that have been labeled and classify new point clouds using the trained model. The recommended format of the point clouds is the LAS / LAZ.
 
-![Initial application view](https://github.com/geosolutions-it/digital-twin-toolbox/wiki/images/classifier_wiki_image2.png)
+![classifier_wiki_image2](https://github.com/Gpetrak/digital-twin-toolbox/assets/5483452/d3cbfafc-892b-4120-a2cb-e6bcbc67d7c3)
 
 The encoding of the classes follows the [ASPRS 1.4 standard](https://www.asprs.org/wp-content/uploads/2019/03/LAS_1_4_r14.pdf) while the following classses are supported:
 
