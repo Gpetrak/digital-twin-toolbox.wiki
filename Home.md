@@ -89,13 +89,13 @@ At first, create two sub-folders in the ./static folder: one for the storage of 
 ## Model generation
 At first, store the point cloud(s) that will be used in the training process in the "class_data" folder. Be aware that the point cloud(s) has to be already classified in order the classification values to be used by the classifier as ground truth. Use an external software (CloudCompare is recommended) in order to check if the point clouds are classified and which classes have been labeled.
 
-To train a model using Random Forest algorithm in order to recognize the classes: ground, high vegetation and buildings, execute the following command::
+To train a model using Random Forest algorithm in order to recognize the classes: ground, high vegetation and buildings, execute the following command:
 
 ```bash
 ./pctrain /data/dataset-path/class_data/<input>.laz --output /data/dataset-path/models/<model_name>.bin --classes 2,3,6
 ```
 
-The user is able to use different parameterization including the following parameters:
+The user is able to parameterize the training process accordingly, using the following parameters:
 
 Parameter | Description
 --- | ---
