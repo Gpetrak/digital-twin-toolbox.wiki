@@ -1,6 +1,6 @@
 ## Digital Twin Toolbox classifier
 
-Digital Twin Toolbox classifier is a tool for point cloud classification which is based on the OpenPointClass [link](https://github.com/uav4geo/OpenPointClass), a C++ implementation for the machine learning algorithms of Random Forest and Gradient Boosted trees. The user is able to generate a model, training the classifier with point clouds that have been labeled while afterwards, can classify new point clouds using the trained model. The recommended format of the point clouds is the LAS / LAZ.
+Digital Twin Toolbox classifier is a tool for point cloud classification which is based on the [OpenPointClass](https://github.com/uav4geo/OpenPointClass), a C++ implementation for the machine learning algorithms of Random Forest and Gradient Boosted trees. The user is able train the classifier with point clouds that have been labeled and classify new point clouds using the trained model. The recommended format of the point clouds is the LAS / LAZ.
 
 ![Initial application view](https://github.com/geosolutions-it/digital-twin-toolbox/wiki/images/classifier_wiki_image2.png)
 
