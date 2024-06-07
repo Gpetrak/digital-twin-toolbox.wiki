@@ -87,7 +87,7 @@ At first, create two sub-folders in the ./static folder: one for the storage of 
 -- Point cloud classification using a model
 
 ## Model generation
-At first, store in the "class_data" folder, the point cloud(s) that will be used in the training process. Be aware that the point cloud(s) has to be already classified in order the classifier to use the classification labels as ground truth and train the model. Use an external software (CloudCompare is recommended) in order to check if the point clouds are classified and which classes have been labeled before the training process.
+At first, store the point cloud(s) that will be used in the training process in the "class_data" folder. Be aware that the point cloud(s) has to be already classified in order the classifier to use the classification labels as ground truth and train the model. Use an external software (CloudCompare is recommended) in order to check if the point clouds are classified and which classes have been labeled.
 
 To train a model in order to recognize the classes: ground, high vegetation and buildings using Random Forest algorithm and the default parameterization, execute the following command:
 
