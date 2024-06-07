@@ -45,7 +45,7 @@ However, the user is able to re-map the classification encoding, by creating a <
 }
 ```
 
-## Prepare the environment of the classifier
+## Preparation of the classifier's environment
 After the installation and setup of the Digital Twin Toolbox through the "docker compose up" command, all the containers should be up and running. To check that the containers are up and running, type the following command:
 
 ```bash
